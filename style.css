@@ -1,0 +1,74 @@
+body {
+margin:0;
+font-family:sans-serif;
+background:#0d1b2a;
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.main-title {
+font-size:2rem;
+margin-top:40px;
+}
+
+.cake-wrap {
+margin:40px auto;
+cursor:pointer;
+}
+
+.flame {
+width:12px;
+height:24px;
+background:orange;
+border-radius:50%;
+display:inline-block;
+margin:0 10px;
+animation:flicker .4s infinite alternate;
+}
+
+@keyframes flicker {
+from {transform:scale(1);}
+to {transform:scale(0.8);}
+}
+
+.hidden {opacity:0;}
+#openBtnWrap {transition:1s;}
+
+.btn {
+padding:12px 24px;
+background:red;
+color:white;
+text-decoration:none;
+border-radius:20px;
+display:inline-block;
+margin-top:20px;
+}
+
+.wave {
+position:fixed;
+bottom:0;
+width:200%;
+height:60px;
+background:rgba(255,255,255,0.1);
+animation:wave 6s linear infinite;
+}
+
+.wave2 {animation-duration:10s; opacity:.5;}
+
+@keyframes wave {
+from {transform:translateX(0);}
+to {transform:translateX(-50%);}
+}
+
+.scroll {
+background:#fff;
+color:#000;
+margin:40px;
+padding:20px;
+border-radius:10px;
+}
+
+@keyframes fall {
+to {transform:translateY(100vh);opacity:0;}
+}
